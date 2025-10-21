@@ -34,6 +34,6 @@ Refresh Data | Export Report | Emergency Stop
 
 © 2025 Industrial Monitoring System
 
-Student: [Full Name] | ID: [Matric Number]
+Student: MUHAMMAD IZDIHAR FIRAS | ID: VC23022
 
-Submission Date: [Actual Date] | Course: BY13124
+Submission Date: 22/10/2025 | Course: BVI3124
